@@ -8,10 +8,10 @@ Great arguments have been written about the meaning of those two words; here are
 
 |Simulation|Emulation|
 |---|---|
-|Strives to recreate internal workings to fine, mostly exact detail, with an eye to reach a desired overall effect.  In other words, _"The means ARE the ends"_.  Simulation provides a functional model of the bridge, SoC, and NVM, and exercises their hardware interactions.  Firmware and OS driver writers care because their code touches that touches "real hardware".|Focuses primarily with the end results or net effects, perhaps with little or no concern for internal workings.  In other words, _"The ends justify the means"_.  Some kernel layers, OS libraries and user applications don't actually need to "see" that hardware to use it.  Emulation can let the hardware be invisible.|
+|Strives to recreate internal workings to fine, mostly exact detail, with an eye to reach a desired overall effect.  Here _"The means ARE the ends"_ and results are accurate at a micro scale.  Simulation provides a functional model of the bridge, SoC, and NVM, and exercises their hardware interactions.  Firmware and OS driver writers care because their code touches that touches "real hardware".|Focuses primarily with the end results or net effects, perhaps with little or no concern for internal workings.  In other words, _"The ends justify the means"_ as long as results are accurate at a macro scale.  Some kernel layers, OS libraries and user applications don't actually need to "see" that hardware to use it.  Emulation can let the hardware be invisible.|
 
-This simplified version of the multi-node diagram should offer some clarity:
+This simplified version of the multi-node diagram may offer some clarity:
 
 ![Simplified fabric diagram](https://github.com/FabricAttachedMemory/Emulation/blob/svgvspng/images/Simplified%20sim%20vs%20em.png)
 
-Simulation is a more accurate virtual platform but has tremendous performance requirement on the host system; faithful reproduction of all those ICs doesn't come cheap.  Emulation chooses to ignore the minutiae of the hardware (which seems "invisible" after proper configuration) and yields the functional end results at a macro scale.  Large classes of software can be written in the simpler emulation environment, on much less performant hosts (like a laptop).
+Simulation is a more accurate virtual platform but has tremendous performance requirement on the host system; faithful reproduction of all those ICs doesn't come cheap.  Emulation chooses to ignore the minutiae of the hardware (which seems "invisible" after proper configuration) and yields the functional end results.  Large classes of software can be written in the simpler emulation environment running on hosts no more powerful than a laptop.
