@@ -9,7 +9,7 @@ QEMU offers a feature which exactly fits this need: Inter-Virtual Machine Shared
 
 This physical address space in the VM is backed by a file in the host.  That file exists as a POSIX shared memory object of the given **NAME**, visible on the VM host file system as /dev/shm/**NAME**. Furthermore, if multiple VMs specify the same object name, they do indeed share the same file on the host.  Hence, the physical address space is shared among all VMs so configured. 
 
-![QEMU with IVHSHMEM](https://github.com/FabricAttachedMemory/Emulation/blob/svgvspng/images4wiki/IVSHMEM.png)
+![QEMU with IVHSHMEM](https://github.com/FabricAttachedMemory/Emulation/blob/master/images4wiki/IVSHMEM.png)
 
 All "nodes" share the same backing store.   Additionally, they are all connected via standard QEMU/libvirt networking to each other and the VM host.
 ***
