@@ -10,7 +10,7 @@ The Machine is a collection of up to eighty nodes; each node has both some priva
 * Several terabytes of Non-Volatile Memory (NVM) which is byte-addressable
 * Proprietary "bridge" ICs that tie all nodes together in the _memory fabric_
 
-![Node hardware](https://github.com/FabricAttachedMemory/Emulation/blob/master/images/Node%20hardware.png)
+![Node hardware](https://github.com/FabricAttachedMemory/Emulation/blob/master/images4wiki/Node%20hardware.png)
 
 The primary purpose of the bridge is to translate and route memory access from any SoC to any other node's NVM.  This is represented in the above diagram: the bridges on the top and middle nodes have been program to provide the top SoC with access to the middle node's NVM.
 
