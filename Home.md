@@ -1,7 +1,7 @@
 # The Machine 
 **from Hewlett Packard Enterprise and HP Labs**
 
-**The Machine** is a prototype system and architectural showcase built around memory-centric computing.  Much more background information can be found at [the official HP Labs website for The Machine](http://www.labs.hpe.com/research/themachine/)  This wiki provides more insight into the section of The Machine know as _Fabric-Attached Memory_.  After perusing it, the [README of the actual repo](https://github.com/FabricAttachedMemory/Emulation) should make much more sense.   Finally you can clone the repo and create an emulation environment that mimics the fabric-attached memory of The Machine.
+**The Machine** is a prototype system and architectural showcase built around memory-centric computing.  Much more background information can be found at [the official HP Labs website for The Machine](http://www.labs.hpe.com/research/themachine/)  This wiki provides more insight into the section of The Machine know as _Fabric-Attached Memory_.  After perusing it, the [README of the actual repo](https://github.com/FabricAttachedMemory/Emulation) should make much more sense.   Then you can clone the repo and create an emulation environment that mimics the fabric-attached memory of The Machine.
 
 ***
 The Machine is a collection of up to eighty nodes; each node has both some private and shared resources.
