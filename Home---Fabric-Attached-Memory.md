@@ -26,4 +26,4 @@ The NVM is persistent, and as it's byte addressable, accessed by memory referenc
 
     myptr->myfield = 42;
 
-The data is persistent with access times much faster than flash.  Now we just have to write that pesky library API **allocate_fabric_attached_memory**, but how can that be done without The Machine?
+The data is persistent with access times much faster than flash.  Now we just have to write that pesky library API **allocate_fabric_attached_memory**, but how can that be done when the execution platform is still being designed?
