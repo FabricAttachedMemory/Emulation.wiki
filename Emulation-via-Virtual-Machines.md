@@ -2,7 +2,7 @@
 
 A virtual machine (VM) offers a great analogy to the SoC on a node of The Machine.  A VM has its own DRAM and copy of Linux along with networking and other IO "devices".  It's a solid foundation to create the full node; all that's lacking is the fabric-attached memory.  If we ignore the "overhead" of the bridge hardware, all that's needed is some way to augment the physical address space of a VM with a backing store and have that backing store shared across multiple VMs.
 
-QEMU offers a feature which exactly fits this need: Inter-Virtual Machine Shared Memory, or IVHSMEM.  The IVSHMEM mechanism 
+QEMU offers a feature which exactly fits this need: Inter-Virtual Machine Shared Memory, or IVSHMEM.  The IVSHMEM mechanism 
 
 * Provides a pseudo PCI device to a VM with a specified size and **NAME**
 * BAR2 of the PCI device specifies the physical address of the "memory"
