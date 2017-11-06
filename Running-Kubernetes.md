@@ -1,6 +1,6 @@
 The process for bringing up Kubernetes on a fabric-attached memory cluster is very similar to the one for using _kubeadm_ to create a Kubernetes cluster at https://kubernetes.io/docs/setup/independent/create-cluster-kubeadm/.  In this particular process we configure the flannel networking plugin to enable flexible networking between pods and for external access to services.
 
-## Enable ontainer communication between hosts 
+## Enable container communication between hosts 
 
 For Docker 1.13 and above it is no longer possible for containers to forward packets outside the host machine.  To re-enable this feature, which is required for multi-node communications in Kubernetes, apply the following workaround
 
