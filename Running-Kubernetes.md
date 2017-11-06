@@ -1,5 +1,20 @@
 The process for bringing up Kubernetes on a fabric-attached memory cluster is very similar to the one for using _kubeadm_ to create a Kubernetes cluster at https://kubernetes.io/docs/setup/independent/create-cluster-kubeadm/.  In this particular process we configure the flannel networking plugin to enable flexible networking between pods and for external access to services.
 
+## Enable ontainer communication between hosts 
+
+For Docker 1.13 and above it is no longer possible for containers to forward packets outside the host machine.  To re-enable this feature, which is required for multi-node communications in Kubernetes, apply the following workaround
+
+    $ sudo mkdir -p /etc/systemd/system/docker.service.d
+    $ cat > /tmp/enable-ip-fowarding.conf << EOF
+    [Service]
+    ExecStartPost="iptables -P FORWARD ACCEPT"
+    EOF
+    $ sudo mv /tmp/enable-ip-fowarding.conf /etc/systemd/system/docker.service.d
+    $ sudo systemctl daemon-reload
+    $ sudo systemctl restart docker
+
+This problem is documented at https://github.com/kubernetes/kubernetes/issues/40182 but there is no official fix or recommended workaround.
+
 ## Initialise master node
 
 Run _kubeadm init_ to initialise the master node.  To enable networking with flannel we use the _--pod-network-cidr_ argument to specify a IPv4 subnet range that will be broken down and handed out to each node in the cluster for use by pods.
@@ -53,4 +68,3 @@ We are going to deploy a Wordpress installation on our cluster using the example
     $ sudo -E kubectl create secret generic mysql-pass --from-literal=password=passw0rd
     $ sudo -E kubectl create -f https://kubernetes.io/docs/tutorials/stateful-application/mysql-wordpress-persistent-volume/mysql-deployment.yaml
     $ sudo -E kubectl create -f https://kubernetes.io/docs/tutorials/stateful-application/mysql-wordpress-persistent-volume/wordpress-deployment.yaml
-
