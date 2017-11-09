@@ -7,7 +7,7 @@ For Docker 1.13 and above it is no longer possible for containers to forward pac
     $ sudo mkdir -p /etc/systemd/system/docker.service.d
     $ cat > /tmp/enable-ip-fowarding.conf << EOF
     [Service]
-    ExecStartPost="iptables -P FORWARD ACCEPT"
+    ExecStartPost="/sbin/iptables -P FORWARD ACCEPT"
     EOF
     $ sudo mv /tmp/enable-ip-fowarding.conf /etc/systemd/system/docker.service.d
     $ sudo systemctl daemon-reload
