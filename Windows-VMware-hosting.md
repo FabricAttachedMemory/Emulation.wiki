@@ -23,3 +23,10 @@ Resources needed for the "host" Debian VM plus the nested VMs (one per "node")
 1. Name the Virtual Machine: whatever you like, but as it will function as the ToRMS, that might be a good name.
 1. Specify disk capacity:  the default 20G is sufficient for up to four "node" VMs, assuming you do NOT put a desktop environment on the host VM.  Single/multiple files is not important, use the default.
 1. Ready to create Virtual Machine: review your choices, the default networking is NAT (use it).  There's no reason to customize any hardware.
+
+## Customize the "Host" VM on first boot
+1. Use the whole disk, LVM and partitioning is not needed
+2. Advanced use: repartition the (virtual) drive to remove swap space
+3. Normal user should be "l4mdc"
+4. Suggested password is "iforgot" for both root and l4mdc.
+5. When it reboots, log in.
