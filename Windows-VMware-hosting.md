@@ -21,4 +21,5 @@ Resources needed for the "host" Debian VM plus the nested VMs (one per "node")
 1. Guest OS Installation: installer disk image file, choose the "debian-9.x.y-amd64-netinst.iso" in your Downloads folder
 1. Select a Guest OS: Choose Linux, Debian 64-bit, with the highest release available (ie, 8.x is fine)
 1. Name the Virtual Machine: whatever you like, but as it will function as the ToRMS, that might be a good name.
-1. Specify disk capacity:  the default 20G is sufficient for up to four "node" VMs, assuming you do NOT put a desktop environment on the host VM.
+1. Specify disk capacity:  the default 20G is sufficient for up to four "node" VMs, assuming you do NOT put a desktop environment on the host VM.  Single/multiple files is not important, use the default.
+1. Ready to create Virtual Machine: review your choices, the default networking is NAT (use it).  There's no reason to customize any hardware.
