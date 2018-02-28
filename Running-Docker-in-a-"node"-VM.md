@@ -11,7 +11,7 @@ Execute the following commands to configure a HTTP proxy for the Docker server:
     [Service]
     Environment="HTTP_PROXY=http://proxy.bigcorp.com:8080"
     Environment="HTTPS_PROXY=http://proxy.bigcorp.com:8080"
-    Environment="NO_PROXY=127.0.0.1,localhost
+    Environment="NO_PROXY=127.0.0.1,localhost"
     EOF
     $ sudo mv /tmp/httpd-proxy.conf /etc/systemd/system/docker.service.d
     $ sudo systemctl daemon-reload
